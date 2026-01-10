@@ -1,5 +1,5 @@
 package lk.ijse.spring.dto;/*
-    @author Dasun
+    @author Chaitanya
 */
 
 import lombok.AllArgsConstructor;

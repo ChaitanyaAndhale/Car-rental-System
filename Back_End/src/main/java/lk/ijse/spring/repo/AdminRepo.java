@@ -1,5 +1,5 @@
 package lk.ijse.spring.repo;/*
-    @author Dasun
+    @author Chaitanya
 */
 
 import lk.ijse.spring.entity.Admin;
